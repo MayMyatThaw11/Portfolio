@@ -19,9 +19,9 @@ function HackathonList(){
           <p className="hackathon-role">{event.role}</p>
           <p>{event.description}</p>
           {event.certificate&&<figure className="hackathon-certificate">
-            <a href={event.certificate} target="_blank" rel="noreferrer" aria-label={`View ${event.title} participation certificate (opens in a new tab)`}>
-              <img src={event.certificate} width="1056" height="816" loading="lazy" alt="NASA Space Apps Challenge 2026 Galactic Problem Solver participation certificate presented to May Myat Thaw, dated November 14–15, 2026"/>
-              <span><FileImage size={16} aria-hidden="true"/>View participation certificate</span>
+            <a href={event.certificate} target="_blank" rel="noreferrer" aria-label={`View ${event.title} ${event.certificateLabel} (opens in a new tab)`}>
+              <img src={event.certificate} width={event.imageWidth} height={event.imageHeight} loading="lazy" alt={event.imageAlt}/>
+              <span><FileImage size={16} aria-hidden="true"/>View {event.certificateLabel}</span>
             </a>
             <figcaption>{event.recognition}</figcaption>
           </figure>}

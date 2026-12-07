@@ -1,7 +1,6 @@
 // Hackathon participation is separate from professional qualifications.
 // NASA details are transcribed from the supplied participation certificate.
-// UIT participation was supplied by May Myat Thaw;
-// dates, awards, project stacks, and event associations are not inferred.
+// UIT recognition is transcribed from the supplied team certificate.
 export const hackathons = [
   {
     id: 'nasa-space-apps-2026',
@@ -11,6 +10,10 @@ export const hackathons = [
     description: 'Participated in the 2026 NASA Space Apps Challenge, addressing challenges on Earth and in space.',
     recognition: 'Galactic Problem Solver — participation certificate',
     certificate: '/nasa-space-apps-2026-certificate.jpeg',
+    certificateLabel: 'participation certificate',
+    imageWidth: 1056,
+    imageHeight: 816,
+    imageAlt: 'NASA Space Apps Challenge 2026 Galactic Problem Solver participation certificate presented to May Myat Thaw, dated November 14–15, 2026',
   },
   {
     id: 'uit-hackathon',
@@ -18,6 +21,12 @@ export const hackathons = [
     date: null,
     role: 'Hackathon participant',
     description: 'Participated in the UIT Hackathon at the University of Information Technology.',
+    recognition: 'Honorable Mention awarded to the Binary Brain team for AgroGuard at UIT Innovative Hackathon 2026, held 22–24 July 2026.',
+    certificate: '/uit-hackathon-2026-certificate.jpg',
+    certificateLabel: 'Honorable Mention certificate',
+    imageWidth: 1232,
+    imageHeight: 848,
+    imageAlt: 'Certificate of Honorable Mention presented to the Binary Brain team for AgroGuard at UIT Innovative Hackathon 2026, held 22–24 July 2026',
   },
 ];
 
