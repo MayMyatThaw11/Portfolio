@@ -148,3 +148,12 @@ h1,h2,h3,h4,p,dd,a,figcaption{overflow-wrap:break-word}
 .certificate-link>svg{flex-shrink:0;margin:0}
 @media(max-width:1100px){.certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.skills-grid,.certificate-grid{grid-template-columns:minmax(0,1fr)}.certificate-featured{grid-column:auto}.certificate{padding:24px}.certificate-grid{gap:20px}}
+
+/* Collaborative projects reuse the portfolio theme, grid and motion. */
+.project-badge{display:inline-block;max-width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:var(--soft);color:var(--accent);font-size:.8rem;font-weight:600;line-height:1.6;margin-bottom:16px}
+.project-info .project-team{min-height:0;margin-bottom:12px;color:var(--text);font-size:.875rem}
+.project-features{padding-left:22px;list-style:disc;color:var(--muted);margin-bottom:28px}
+.project-features li{margin-bottom:8px}
+.project-certificate{margin:32px 0 0}
+.project-certificate img,.certificate-preview img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.certificate-preview{display:block;width:100%;margin-top:20px}
