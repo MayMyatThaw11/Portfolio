@@ -1,0 +1,47 @@
+.case-study{max-width:1200px}
+.case-study .case-hero{max-width:960px;margin-bottom:48px}
+.case-hero .eyebrow{margin:0 0 16px}
+.case-hero h1{font-size:clamp(2rem,4.8vw,4.2rem);line-height:1.13;margin:0 0 24px;text-wrap:balance}
+.case-hero .detail-lead{max-width:65ch;font-size:clamp(1rem,1.8vw,1.2rem);line-height:1.8;margin:0 0 24px}
+.case-section{margin:0 0 48px;min-width:0}
+.case-section h2{font-size:clamp(1.5rem,2.5vw,2rem);line-height:1.3;margin:0 0 24px;letter-spacing:-.035em}
+.case-section h3{font-size:1.15rem;line-height:1.4;margin:24px 0 12px}
+.case-section p{line-height:1.8;margin:0 0 16px}
+.case-section p:last-child{margin-bottom:0}
+.case-section-heading{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.case-section-heading h2{margin:0}
+.case-section-heading>svg{color:var(--accent);flex-shrink:0}
+.overview-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:32px;align-items:start}
+.overview-copy{max-width:68ch}
+.project-information{padding:24px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.project-information dl{margin:0;display:grid;gap:18px}
+.project-information dt{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:.8rem;font-weight:600;margin-bottom:6px}
+.project-information dd{font-size:.95rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.case-features{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.case-features li{display:flex;align-items:center;gap:12px;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.6}
+.case-features svg{color:var(--accent);flex-shrink:0}
+.case-stack{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.case-stack li{padding:9px 15px;border:1px solid var(--line);border-radius:8px;background:var(--soft);font-size:.9rem}
+.collaboration-panel{padding:28px;border:1px solid var(--line);border-radius:14px;background:var(--secondary)}
+.collaboration-panel h3{margin-top:0}
+.case-gallery{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.case-gallery .project-art{aspect-ratio:auto;height:clamp(240px,43vw,530px)}
+.case-gallery .project-art img{object-fit:contain;padding:16px}
+.case-gallery .art-marshab img{padding:0}
+.project-art.supplied-cover.art-space-health{background:#000}
+.case-gallery figcaption{padding:14px 20px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+.recognition-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);align-items:center;gap:32px;border:1px solid var(--line);border-radius:14px;background:var(--secondary);padding:28px}
+.recognition-card h3{margin:0 0 16px;font-size:1.4rem}
+.recognition-team{color:var(--accent);font-weight:600}
+.certificate-trigger{display:block;width:100%;max-width:480px;margin-inline:auto;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-align:left}
+.certificate-trigger img{width:100%;height:auto;object-fit:contain;border-radius:4px}
+.certificate-trigger>span{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--accent);font-size:.85rem;padding:14px 4px 2px}
+.certificate-dialog{position:fixed;inset:0;margin:auto;width:min(1100px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--text);overflow:auto}
+.certificate-dialog::backdrop{background:#010223d9;backdrop-filter:blur(5px)}
+.certificate-dialog-content{padding:20px}
+.certificate-dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.certificate-dialog-heading h2{font-size:1.2rem;margin:0}
+.certificate-dialog img{width:100%;height:auto;max-height:72dvh;object-fit:contain}
+.certificate-dialog .text-link{display:inline-flex;align-items:center;gap:8px;margin:16px 0 0}
+@media(max-width:960px){.overview-grid{grid-template-columns:1fr}.project-information dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.case-features{grid-template-columns:repeat(2,minmax(0,1fr))}.recognition-card{grid-template-columns:1fr}.recognition-card>div{max-width:65ch}}
+@media(max-width:600px){.case-study .case-hero{margin-bottom:36px}.case-section{margin-bottom:36px}.project-information dl,.case-features{grid-template-columns:1fr}.project-information,.collaboration-panel,.recognition-card{padding:20px}.recognition-card{gap:24px}.case-section-heading{align-items:flex-start}.case-gallery .project-art{height:260px}.case-gallery .art-marshab{height:auto;aspect-ratio:1280/624}.case-gallery figcaption{padding:12px 16px}.certificate-dialog-content{padding:12px}.certificate-dialog-heading h2{font-size:1rem}.case-hero .button-row .button{flex:1 1 150px}}

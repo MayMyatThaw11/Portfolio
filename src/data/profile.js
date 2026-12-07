@@ -25,5 +25,35 @@ const collaborativeProjects = [
  {slug:'marshab',title:'MarsHab — Martian Mapping & Mission Planning',category:'NASA Space Apps Challenge',type:'Team Project',team:'TerrraNexis',badge:'NASA Space Apps · Team Project',description:'A collaborative project focused on Martian terrain exploration, route planning, and mission simulation.',details:'MarsHab is a team project by TerrraNexis for the NASA Space Apps Challenge, focused on exploring Martian terrain and planning simulated missions.',features:['Real Martian terrain integration','Elevation visualization','Slope analysis','A* route planning','Mission simulation'],art:'marshab'},
  {slug:'space-health-monitoring',title:'Space Health Monitoring System',category:'NASA Space Apps Challenge',type:'Team Project',badge:'NASA Space Apps · Team Project',description:'A collaborative project focused on astronaut health monitoring, space environmental data visualization, and interactive monitoring dashboards.',details:'A NASA Space Apps Challenge team project bringing astronaut health monitoring and space environmental data together through interactive monitoring dashboards.',art:'space-health'},
  {slug:'agroguard',title:'AgroGuard — Smart Agriculture Platform',category:'Agriculture / Full-Stack',type:'Collaborative Project',team:'Binary Brain',badge:'AgriTech · Collaborative Project',description:'A collaborative smart agriculture platform designed to support farming decisions through crop recommendations, agricultural data, and modern web technologies.',details:'AgroGuard brings crop recommendations and agricultural data into a collaborative smart agriculture platform to support farming decisions.',recognition:'Honorable Mention awarded to the Binary Brain team for AgroGuard at UIT Innovative Hackathon 2026, held 22–24 July 2026.',certificate:'/uit-hackathon-2026-certificate.jpg',art:'agroguard'},
-].map(project=>({...project,stack:[],image:null,github:null,demo:null}));
-export const projects=[...existingProjects,...collaborativeProjects];
+];
+// Technologies verified against the supplied repositories' manifests and READMEs.
+const collaborativeDetails = {
+  marshab: {
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'TanStack Start', 'Python', 'FastAPI', 'Rasterio'],
+    github: 'https://github.com/Emerald144/MarsHab',
+    demo: 'https://frame-forger-plus.lovable.app',
+    image: {src:'/cover-marshab.jpg',alt:'MarsHab application screenshot showing the Martian survival map, terrain layers and area suitability panel'},
+    visualLabel: 'Application screenshot',
+    objective: 'Explore Martian terrain and compare routes to support simulated mission planning.',
+  },
+  'space-health-monitoring': {
+    title: 'AstroTwin — Space Health Monitoring System',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Recharts'],
+    github: 'https://github.com/MayMyatThaw11/AstroTwin',
+    image: {src:'/cover-space-health.jpg',alt:'Concept illustration of an astronaut riding a rocket through space'},
+    visualLabel: 'Concept illustration',
+    objective: 'Bring astronaut health and space environmental information into interactive monitoring views.',
+    features: ['Astronaut health monitoring', 'Space environmental data visualization', 'Interactive monitoring dashboards'],
+    context: 'The AstroTwin prototype uses fictional astronauts and synthetic data.',
+  },
+  agroguard: {
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Chart.js', 'Python', 'FastAPI', 'PostgreSQL'],
+    github: 'https://github.com/MayMyatThaw11/AgroGuard_Quil',
+    image: {src:'/cover-agroguard.jpg',alt:'AgroGuard logo with green leaves, agricultural fields and a golden sun'},
+    visualLabel: 'Project logo',
+    objective: 'Support farming decisions with crop recommendations and accessible agricultural data.',
+    features: ['Crop recommendations', 'Agricultural data visualization', 'Sensor monitoring'],
+  },
+};
+
+export const projects=[...existingProjects,...collaborativeProjects.map(project=>({...project,demo:null,...collaborativeDetails[project.slug]}))];
